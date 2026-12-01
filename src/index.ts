@@ -18,4 +18,5 @@ export * from "./composables/useHistoryState";
 export * from "./composables/useElementSize";
 export * from "./composables/useIdleCallback";
 export * from "./composables/useBroadcastChannel";
+export * from "./composables/useMutationObserver";
 
