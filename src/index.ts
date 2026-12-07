@@ -20,4 +20,6 @@ export * from "./composables/useIdleCallback";
 export * from "./composables/useBroadcastChannel";
 export * from "./composables/useMutationObserver";
 export * from "./composables/useInfiniteScroll";
+export * from "./composables/usePolling";
+
 

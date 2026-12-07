@@ -15,6 +15,7 @@ A high-performance, tree-shakeable collection of **Enterprise Vue 3 Composables*
 | Composable | Category | Description | Key Capabilities |
 | :--- | :--- | :--- | :--- |
 | `useAsyncRetry` | **Async & Resilience** | Async retry controller with backoff | Exponential/linear/fixed backoff, jitter, retryIf filter, abort handle |
+| `usePolling` | **Async & Resilience** | Resilient interval polling controller | Concurrency lock, `AbortSignal` cancellation, visibility pause, error backoff |
 | `useWebSocket` | **Realtime & Network** | Reactive WebSocket connection client | Auto-reconnect with backoff, heartbeat ping/pong, JSON auto-parse, scope cleanup |
 | `useVirtualList` | **Performance** | High-density virtual scrolling window | Dynamic offsets, overscan buffers, programmatic `scrollToIndex` |
 | `useFormValidation` | **State & Forms** | Reactive form validation pipeline | Field dirty/touched flags, async validators, debounced execution |
